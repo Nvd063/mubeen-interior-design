@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="Portfolio of Mubeen Abid — Interior Designer & Sub-Engineer based in Lahore, Pakistan. Specializing in retail layout planning, corporate interiors, 2D drafting, and 3D visualization." />
+    <meta name="keywords"
+        content="Mubeen Abid, Interior Designer Lahore, Sub-Engineer Pakistan, Architectural Drafting, Space Planning, 3D Visualization, AutoCAD, Lumion, SketchUp" />
+    <meta name="author" content="Mubeen Abid" />
+
+    <!-- Open Graph / Meta -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Mubeen Abid — Interior Designer & Sub-Engineer" />
+    <meta property="og:description"
+        content="Bridging aesthetic concepts and structural reality through technical drafting, spatial planning, and high-end visualization." />
+    <meta property="og:url" content="https://mubeenabid.design" />
+
+    <title>Mubeen Abid | Interior Designer & Sub-Engineer</title>
+
+    <!-- Typography: Cormorant Garamond & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet" />
+
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- JSON-LD Structured Data -->
+    <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Mubeen Abid",
+    "jobTitle": "Interior Designer & Sub-Engineer",
+    "telephone": "+92-314-4404057",
+    "email": "businesswithmubeen@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Lahore",
+      "addressCountry": "Pakistan"
+    },
+    "knowsAbout": [
+      "Interior Design",
+      "Architectural Drafting",
+      "Space Planning",
+      "3D Modeling & Visualization",
+      "Site Supervision"
+    ]
+  }
+  </script>
+</head>
+
+<body>
+
+    <!-- Custom Cursor Elements -->
+    <div class="custom-cursor" id="cursor"></div>
+    <div class="custom-cursor-follower" id="cursorFollower">
+        <span class="cursor-label" id="cursorLabel">VIEW</span>
+    </div>
+
+    <!-- Subtle Blueprint Architectural Grid Overlay -->
+    <div class="blueprint-grid" aria-hidden="true"></div>
+
+    <!-- Header & Navigation -->
+    <header class="site-header" id="navbar">
+        <div class="header-inner">
+            <a href="#hero" class="brand-logo">
+                <span class="brand-title">MUBEEN ABID</span>
+                <span class="brand-subtitle">INTERIOR & SUB-ENGINEER</span>
+            </a>
+
+            <nav class="desktop-nav" aria-label="Main Navigation">
+                <ul class="nav-links">
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#expertise" class="nav-link">Expertise</a></li>
+                    <li><a href="#projects" class="nav-link">Selected Work</a></li>
+                    <li><a href="#archive" class="nav-link">Technical Archive</a></li>
+                    <li><a href="#experience" class="nav-link">Experience</a></li>
+                    <li><a href="#process" class="nav-link">Process</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-cta-wrap">
+                <a href="#contact" class="btn-text-action">Let’s Work Together <span class="arrow-glyph">↗</span></a>
+                <button class="hamburger-btn" id="hamburgerBtn" aria-label="Toggle Menu" aria-expanded="false">
+                    <span class="bar top-bar"></span>
+                    <span class="bar bot-bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Fullscreen Menu -->
+    <div class="mobile-menu-overlay" id="mobileMenu" aria-hidden="true">
+        <div class="mobile-menu-inner">
+            <div class="mobile-menu-meta">
+                <span class="meta-label">NAVIGATION / INDEX</span>
+                <span class="meta-loc">LAHORE, PK</span>
+            </div>
+            <ul class="mobile-links">
+                <li><a href="#about" class="mobile-link"><span>01</span> About</a></li>
+                <li><a href="#expertise" class="mobile-link"><span>02</span> Expertise</a></li>
+                <li><a href="#projects" class="mobile-link"><span>03</span> Selected Work</a></li>
+                <li><a href="#archive" class="mobile-link"><span>04</span> Technical Archive</a></li>
+                <li><a href="#experience" class="mobile-link"><span>05</span> Experience</a></li>
+                <li><a href="#process" class="mobile-link"><span>06</span> Process</a></li>
+                <li><a href="#contact" class="mobile-link"><span>07</span> Contact</a></li>
+            </ul>
+            <div class="mobile-menu-footer">
+                <p>businesswithmubeen@gmail.com</p>
+                <p>+92 314 4404057</p>
+            </div>
+        </div>
+    </div>
+
+    <main>
+        <!-- 01: Hero Section -->
+        <section class="hero-section" id="hero">
+            <div class="container hero-container">
+                <div class="hero-header-meta reveal">
+                    <div class="meta-item">
+                        <span class="meta-code">LOC / 31.5204° N, 74.3587° E</span>
+                        <span class="meta-val">Lahore, Pakistan</span>
+                    </div>
+                    <div class="meta-item">
+                        <span class="meta-code">PRACTICE</span>
+                        <span class="meta-val">Interior + Architectural Planning</span>
+                    </div>
+                    <div class="meta-item">
+                        <span class="meta-code">DISCIPLINE</span>
+                        <span class="meta-val">Commercial · Residential · Industrial</span>
+                    </div>
+                </div>
+
+                <div class="hero-main-grid">
+                    <div class="hero-title-area">
+                        <h1 class="hero-title reveal">
+                            <span>DESIGNING SPACES</span>
+                            <span>THAT DEFINE</span>
+                            <span class="italicized">HOW WE LIVE.</span>
+                        </h1>
+                        <div class="hero-subtext reveal">
+                            <p class="lead-statement">
+                                Architectural planning, interior design, spatial development, and 3D visualization —
+                                bridging the divide between structural drawing and built environment.
+                            </p>
+                            <div class="hero-actions">
+                                <a href="#projects" class="btn-primary" data-cursor="EXPLORE">Explore Projects <span
+                                        class="arrow-glyph">↓</span></a>
+                                <a href="#contact" class="btn-secondary" data-cursor="CONNECT">Initiate Project</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="hero-visual-frame reveal">
+                        <div class="hero-media-wrapper" data-cursor="EXPAND">
+                            <div class="visual-placeholder architectural-hero">
+                                <div class="technical-mark top-left">SEC // 001-A</div>
+                                <div class="technical-mark bottom-right">SCALE 1:100</div>
+                                <div class="placeholder-caption">
+                                    <span class="tag">FEATURED STUDY</span>
+                                    <h4>Zara Shahjahan & Dua Construction</h4>
+                                    <p>Retail & Commercial Planning Projects</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="hero-specs-badge">
+                            <span class="spec-number">47K</span>
+                            <span class="spec-desc">SQ.FT COMMERCIAL STUDY / ELAN</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-scroll-indicator reveal">
+                    <span class="line-run"></span>
+                    <span class="scroll-txt">SCROLL TO INSPECT ARCHIVE</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- 02: Editorial Statement / About -->
+        <section class="editorial-about-section" id="about">
+            <div class="container">
+                <div class="section-label reveal">
+                    <span class="section-idx">01 // PHILOSOPHY & PROFILE</span>
+                    <span class="section-rule"></span>
+                </div>
+
+                <div class="editorial-grid">
+                    <div class="statement-col reveal">
+                        <h2 class="editorial-headline">
+                            FROM TECHNICAL DRAFTING TO ENVIRONMENTS PEOPLE ACTUALLY INHABIT.
+                        </h2>
+                        <div class="academic-strip">
+                            <div class="academic-node">
+                                <span class="node-year">2023 — Present</span>
+                                <p class="node-title">Bachelor of Science in Interior Design</p>
+                                <p class="node-inst">University of South Asia</p>
+                            </div>
+                            <div class="academic-node">
+                                <span class="node-year">2021</span>
+                                <p class="node-title">Diploma of Associate Engineering (DAE)</p>
+                                <p class="node-inst">Government College of Technology</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="narrative-col reveal">
+                        <p class="editorial-body">
+                            Mubeen Abid is an Interior Designer and Sub-Engineer operating at the intersection of
+                            technical structural drafting, spatial optimization, and high-fidelity 3D visualization.
+                        </p>
+                        <p class="editorial-body light">
+                            Leveraging an Associate Engineering background, his methodology eliminates the typical
+                            friction between aesthetic ambition and structural feasibility. Every interior partition,
+                            retail layout, and site plan is drafted with buildability, code compliance, and human
+                            movement patterns at its core.
+                        </p>
+                        <div class="spec-matrix-grid">
+                            <div class="spec-box">
+                                <span class="box-num">47K+</span>
+                                <span class="box-lbl">SQ.FT COMMERCIAL LAYOUT STUDY</span>
+                            </div>
+                            <div class="spec-box">
+                                <span class="box-num">75</span>
+                                <span class="box-lbl">ACRES INDUSTRIAL SITE PLANNING</span>
+                            </div>
+                            <div class="spec-box">
+                                <span class="box-num">15K</span>
+                                <span class="box-lbl">SQ.FT PRE-FAB STEEL PLANNING</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 03: Capabilities / What I Do -->
+        <section class="expertise-section" id="expertise">
+            <div class="container">
+                <div class="section-label reveal">
+                    <span class="section-idx">02 // TECHNICAL CAPABILITIES</span>
+                    <span class="section-rule"></span>
+                </div>
+                <h2 class="section-heading reveal">CORE PRACTICE DISCIPLINES</h2>
+
+                <div class="expertise-list">
+                    <div class="expertise-item reveal" data-cursor="INSPECT">
+                        <div class="item-meta">
+                            <span class="item-num">01</span>
+                            <h3 class="item-title">Interior Design</h3>
+                        </div>
+                        <p class="item-desc">Material curation, mood-board translation, spatial flow, and contextual
+                            interior architecture for retail flagships and executive suites.</p>
+                        <span class="item-scope">Commercial · Corporate · Residential</span>
+                    </div>
+
+                    <div class="expertise-item reveal" data-cursor="INSPECT">
+                        <div class="item-meta">
+                            <span class="item-num">02</span>
+                            <h3 class="item-title">Space Planning</h3>
+                        </div>
+                        <p class="item-desc">Circulation analysis, ergonomic workflow distribution, and maximum spatial
+                            yield calculation across tight plots to sprawling corporate floors.</p>
+                        <span class="item-scope">Retail Malls · Office Floors · Residences</span>
+                    </div>
+
+                    <div class="expertise-item reveal" data-cursor="INSPECT">
+                        <div class="item-meta">
+                            <span class="item-num">03</span>
+                            <h3 class="item-title">Architectural Drafting & 2D Layouts</h3>
+                        </div>
+                        <p class="item-desc">High-precision AutoCAD working drawings, structural condition surveys,
+                            electrical coordination layouts, and dimensioned architectural plans.</p>
+                        <span class="item-scope">AutoCAD · As-Built Drawings · GA Plans</span>
+                    </div>
+
+                    <div class="expertise-item reveal" data-cursor="INSPECT">
+                        <div class="item-meta">
+                            <span class="item-num">04</span>
+                            <h3 class="item-title">3D Modeling & Visualization</h3>
+                        </div>
+                        <p class="item-desc">Accurate 3D geometry generation followed by atmospheric lighting, textured
+                            material studies, and photorealistic spatial rendering.</p>
+                        <span class="item-scope">SketchUp · Lumion · Enscape · D5 Render</span>
+                    </div>
+
+                    <div class="expertise-item reveal" data-cursor="INSPECT">
+                        <div class="item-meta">
+                            <span class="item-num">05</span>
+                            <h3 class="item-title">Site Supervision & Execution</h3>
+                        </div>
+                        <p class="item-desc">On-site technical monitoring, contractor trade coordination, existing
+                            condition surveys, and ensuring physical execution honors working drawings.</p>
+                        <span class="item-scope">Site Monitoring · Trade Coordination · QA</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 04: Technical Tools of the Trade -->
+        <section class="tools-section">
+            <div class="container">
+                <div class="section-label reveal">
+                    <span class="section-idx">03 // INSTRUMENTATION</span>
+                    <span class="section-rule"></span>
+                </div>
+                <div class="tools-layout-grid">
+                    <div class="tools-col-left reveal">
+                        <h2 class="tools-title">SOFTWARE & TECHNICAL PROTOCOLS</h2>
+                        <p class="tools-sub">The software ecosystem and technical proficiencies used to take projects
+                            from concept sketches to execution-ready documentation.</p>
+                    </div>
+                    <div class="tools-col-right reveal">
+                        <div class="tool-tags-cloud">
+                            <div class="tool-chip"><span class="chip-cat">DRAFTING</span><span
+                                    class="chip-name">AutoCAD</span></div>
+                            <div class="tool-chip"><span class="chip-cat">GEOMETRY</span><span
+                                    class="chip-name">SketchUp</span></div>
+                            <div class="tool-chip"><span class="chip-cat">REAL-TIME RENDER</span><span
+                                    class="chip-name">Lumion</span></div>
+                            <div class="tool-chip"><span class="chip-cat">REAL-TIME RENDER</span><span
+                                    class="chip-name">Enscape</span></div>
+                            <div class="tool-chip"><span class="chip-cat">RAY-TRACED VIZ</span><span
+                                    class="chip-name">D5 Render</span></div>
+                            <div class="tool-chip"><span class="chip-cat">DOCUMENTATION</span><span class="chip-name">MS
+                                    Office</span></div>
+                        </div>
+                        <div class="core-capabilities-grid">
+                            <div class="cap-cell">✓ Condition Surveys & As-Builts</div>
+                            <div class="cap-cell">✓ Hand Concept Drafting</div>
+                            <div class="cap-cell">✓ Front Elevation Development</div>
+                            <div class="cap-cell">✓ Contractor & Vendor Coordination</div>
+                            <div class="cap-cell">✓ Material Specification Schedules</div>
+                            <div class="cap-cell">✓ Site Verification & Progress Audits</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 05: Featured Projects Section (Grouped by Company / Client) -->
+        <section class="projects-section" id="projects">
+            <div class="container">
+                <div class="projects-header reveal">
+                    <div class="section-label">
+                        <span class="section-idx">04 // COMPLETE PROJECT RECORD</span>
+                        <span class="section-rule"></span>
+                    </div>
+                    <h2 class="section-heading">PROJECTS ACCORDING TO CLIENTS & FIRMS</h2>
+                    <p class="section-sub-text">
+                        Every project, layout plan, drafting assignment, and site execution from professional practice,
+                        arranged by contracting entity. Click any item to inspect technical details.
+                    </p>
+                </div>
+
+                <!-- Company Groups Container populated by JS -->
+                <div class="company-project-groups" id="companyProjectsRoot"></div>
+            </div>
+        </section>
+
+        <!-- 06: Visual Proof / Archive Tabs -->
+        <section class="archive-section" id="archive">
+            <div class="container">
+                <div class="section-label reveal">
+                    <span class="section-idx">05 // TECHNICAL PROOF SYSTEM</span>
+                    <span class="section-rule"></span>
+                </div>
+                <div class="archive-header-wrap reveal">
+                    <h2 class="section-heading">PROJECT TECHNICAL ARCHIVE</h2>
+                    <p class="archive-intro">Examine the foundational drawings, site plans, and layout schematics behind
+                        completed spatial commissions.</p>
+                </div>
+
+                <div class="archive-category-pills reveal">
+                    <button class="archive-pill active" data-tab="drawings">2D CAD & Technical Drawings</button>
+                    <button class="archive-pill" data-tab="renders">3D Visualizations & Renders</button>
+                    <button class="archive-pill" data-tab="planning">Space & Site Planning</button>
+                    <button class="archive-pill" data-tab="supervision">Execution & Supervision</button>
+                </div>
+
+                <div class="archive-gallery-matrix" id="archiveGallery">
+                    <!-- Populated by JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- 07: Professional Experience Timeline -->
+        <section class="experience-section" id="experience">
+            <div class="container">
+                <div class="section-label reveal">
+                    <span class="section-idx">06 // CAREER CHRONOLOGY</span>
+                    <span class="section-rule"></span>
+                </div>
+                <h2 class="section-heading reveal">PROFESSIONAL PRACTICE</h2>
+
+                <div class="timeline-architectural">
+                    <!-- Timeline Entry 1 -->
+                    <div class="timeline-item reveal">
+                        <div class="time-meta">
+                            <span class="time-period">07/2026 — Present</span>
+                            <span class="time-badge">CONTRACT-BASED</span>
+                        </div>
+                        <div class="time-body">
+                            <div class="time-header">
+                                <h3 class="time-role">Interior Designer</h3>
+                                <span class="time-client">Zara Shahjahan</span>
+                            </div>
+                            <p class="time-summary">
+                                Leading retail outlet layout planning, drafting, 3D visualization, and interior space
+                                design for high-traffic mall flagship locations and corporate facilities.
+                            </p>
+                            <ul class="time-deliverables">
+                                <li>Retail Outlet Planning (Dolmen Mall Karachi, Giga Mall Islamabad)</li>
+                                <li>Zara Shahjahan Head Office Planning & Conference Room Interior</li>
+                                <li>Accounts Office Planning, Classroom & Cafeteria Execution</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Entry 2 -->
+                    <div class="timeline-item reveal">
+                        <div class="time-meta">
+                            <span class="time-period">07/2026 — Present</span>
+                            <span class="time-badge">CONTRACT-BASED</span>
+                        </div>
+                        <div class="time-body">
+                            <div class="time-header">
+                                <h3 class="time-role">Interior Designer & Lead Site Supervisor</h3>
+                                <span class="time-client">Dua Construction Services</span>
+                            </div>
+                            <p class="time-summary">
+                                Directing large-scale commercial space layout planning, existing structural surveys, 3D
+                                visualization, and field site supervision.
+                            </p>
+                            <ul class="time-deliverables">
+                                <li>ELAN Brand 47,000 sq.ft Commercial Office Building Layout Plan</li>
+                                <li>ELAN Office Building Existing Condition Survey & CAD Documentation</li>
+                                <li>Maria.B Mills 15,000 sq.ft Pre-fab Steel Structure Layout Planning</li>
+                                <li>1058 Commercial Office Building (1 Kanal Planning) & Site Auditing</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Entry 3 -->
+                    <div class="timeline-item reveal">
+                        <div class="time-meta">
+                            <span class="time-period">07/2026 — Present</span>
+                            <span class="time-badge">CONTRACT-BASED</span>
+                        </div>
+                        <div class="time-body">
+                            <div class="time-header">
+                                <h3 class="time-role">Interior Designer</h3>
+                                <span class="time-client">Maria.B</span>
+                            </div>
+                            <p class="time-summary">
+                                Corporate spatial optimization, 2D working layouts, and 3D modeling for specialized
+                                department wings, boardrooms, and front elevation design.
+                            </p>
+                            <ul class="time-deliverables">
+                                <li>Head Office Conference Room, Vendor Meeting Room & Discussion Areas</li>
+                                <li>Punchers & Tracers Production Layout & Accounts Office Layout</li>
+                                <li>25-A House Front Elevation & 1058 Building Conference Hall Design</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Entry 4 -->
+                    <div class="timeline-item reveal">
+                        <div class="time-meta">
+                            <span class="time-period">01/2024 — 06/2026</span>
+                            <span class="time-badge">CONSULTANT</span>
+                        </div>
+                        <div class="time-body">
+                            <div class="time-header">
+                                <h3 class="time-role">Space Planning & Architecture Consultant</h3>
+                                <span class="time-client">Arcade Homes</span>
+                            </div>
+                            <p class="time-summary">
+                                Delivered full architectural drafting, 2D floor plans, and 3D spatial models for
+                                multi-scale modern residential plots.
+                            </p>
+                            <ul class="time-deliverables">
+                                <li>3 Marla Residential Space Planning & Elevation Drafting</li>
+                                <li>4 Marla & 5 Marla Complete Residential Layouts</li>
+                                <li>Town Planning and Client Spatial Optimization</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Entry 5 -->
+                    <div class="timeline-item reveal">
+                        <div class="time-meta">
+                            <span class="time-period">08/2022 — 03/2024</span>
+                            <span class="time-badge">STAFF</span>
+                        </div>
+                        <div class="time-body">
+                            <div class="time-header">
+                                <h3 class="time-role">Sub-Engineer</h3>
+                                <span class="time-client">Innovative Biscuits Pvt. Ltd</span>
+                            </div>
+                            <p class="time-summary">
+                                Managed industrial drafting, comprehensive zoning plans, and equipment circulation
+                                layouts for expansive industrial infrastructure.
+                            </p>
+                            <ul class="time-deliverables">
+                                <li>75 Acres Industrial Master Planning and 2D Layout Drafting</li>
+                                <li>Factory Floor Circulation and Functional Zoning Plans</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Entry 6 -->
+                    <div class="timeline-item reveal">
+                        <div class="time-meta">
+                            <span class="time-period">08/2021 — 08/2022</span>
+                            <span class="time-badge">STAFF</span>
+                        </div>
+                        <div class="time-body">
+                            <div class="time-header">
+                                <h3 class="time-role">Sub-Engineer</h3>
+                                <span class="time-client">Structural Systems</span>
+                            </div>
+                            <p class="time-summary">
+                                Executed engineering architectural drafting, structural plan documentation, and
+                                residential zoning across premier housing communities.
+                            </p>
+                            <ul class="time-deliverables">
+                                <li>Bahria Town Residence Planning & Drafting</li>
+                                <li>Bahria Orchid & Bahria Nasheman Residential Space Planning</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 08: Work Methodology / Process -->
+        <section class="process-section" id="process">
+            <div class="container">
+                <div class="section-label reveal">
+                    <span class="section-idx">07 // METHODOLOGY</span>
+                    <span class="section-rule"></span>
+                </div>
+                <h2 class="section-heading reveal">FROM SURVEY TO BUILT REALITY</h2>
+
+                <div class="process-flow-grid">
+                    <div class="process-step reveal">
+                        <div class="step-num">01</div>
+                        <h3 class="step-name">Site & Survey</h3>
+                        <p class="step-txt">Comprehensive site measurements, structural condition surveys, client brief
+                            dissection, and spatial requirement matrix.</p>
+                    </div>
+                    <div class="process-step reveal">
+                        <div class="step-num">02</div>
+                        <h3 class="step-name">Space Planning</h3>
+                        <p class="step-txt">Optimizing ergonomics, human transit paths, natural illumination vectors,
+                            and zoning partitions on 2D layouts.</p>
+                    </div>
+                    <div class="process-step reveal">
+                        <div class="step-num">03</div>
+                        <h3 class="step-name">CAD Drafting</h3>
+                        <p class="step-txt">Developing detailed architectural working drawings, elevations, sections,
+                            reflected ceiling plans, and MEP coordination overlays.</p>
+                    </div>
+                    <div class="process-step reveal">
+                        <div class="step-num">04</div>
+                        <h3 class="step-name">3D Modeling</h3>
+                        <p class="step-txt">Constructing true-to-scale dimensional 3D environments in SketchUp with
+                            accurate joinery details and structural components.</p>
+                    </div>
+                    <div class="process-step reveal">
+                        <div class="step-num">05</div>
+                        <h3 class="step-name">High-End Viz</h3>
+                        <p class="step-txt">Applying realistic textures, photometric lighting, and rendering in Lumion,
+                            D5 Render, and Enscape for design sign-off.</p>
+                    </div>
+                    <div class="process-step reveal">
+                        <div class="step-num">06</div>
+                        <h3 class="step-name">Site Execution</h3>
+                        <p class="step-txt">On-site technical supervision, vendor alignment, and material verification
+                            to guarantee physical execution adheres to plans.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 09: Selected Clients & Organizations -->
+        <section class="clients-section">
+            <div class="container">
+                <div class="section-label reveal">
+                    <span class="section-idx">08 // ENGAGEMENTS</span>
+                    <span class="section-rule"></span>
+                </div>
+                <h2 class="clients-subhead reveal">SELECTED PROJECT EXPERIENCE WITH</h2>
+                <div class="clients-minimal-strip reveal">
+                    <div class="client-brand">ZARA SHAHJAHAN</div>
+                    <div class="client-brand">ELAN</div>
+                    <div class="client-brand">MARIA.B</div>
+                    <div class="client-brand">DUA CONSTRUCTION SERVICES</div>
+                    <div class="client-brand">ARCADE HOMES</div>
+                    <div class="client-brand">INNOVATIVE BISCUITS</div>
+                    <div class="client-brand">STRUCTURAL SYSTEMS</div>
+                    <div class="client-brand">FATIMA EMBROIDERY MILLS</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 10: Premium Dark Contact Section -->
+        <section class="contact-section" id="contact">
+            <div class="container contact-container">
+                <div class="contact-header-block reveal">
+                    <span class="contact-tag">COMMISSIONS & CONSULTANCY</span>
+                    <h2 class="contact-giant-title">HAVE A SPACE<br /><span class="italicized">IN MIND?</span></h2>
+                    <p class="contact-prompt">Let’s discuss your next interior transformation, commercial retail
+                        planning, or architectural drafting project.</p>
+                </div>
+
+                <div class="contact-details-grid reveal">
+                    <div class="detail-box">
+                        <span class="detail-label">DIRECT INQUIRIES</span>
+                        <a href="mailto:businesswithmubeen@gmail.com"
+                            class="detail-value highlight-link">businesswithmubeen@gmail.com ↗</a>
+                    </div>
+                    <div class="detail-box">
+                        <span class="detail-label">CALL / WHATSAPP</span>
+                        <a href="tel:+923144404057" class="detail-value highlight-link">+92 314 4404057 ↗</a>
+                    </div>
+                    <div class="detail-box">
+                        <span class="detail-label">STUDIO LOCATION</span>
+                        <p class="detail-value">Lahore, Punjab, Pakistan</p>
+                    </div>
+                </div>
+
+                <div class="contact-action-bar reveal">
+                    <a href="mailto:businesswithmubeen@gmail.com" class="btn-primary">Email Mubeen ↗</a>
+                    <a href="tel:+923144404057" class="btn-secondary">Direct Telephone ↗</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div class="footer-left">
+                <span class="foot-name">MUBEEN ABID</span>
+                <span class="foot-title">Interior Designer & Sub-Engineer</span>
+            </div>
+            <div class="footer-center">
+                <ul class="foot-nav">
+                    <li><a href="#hero">Top</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#projects">Work</a></li>
+                    <li><a href="#archive">Archive</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-right">
+                <p>© 2026 Mubeen Abid. Architectural Portfolio. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Project Detail Modal -->
+    <div class="project-modal" id="projectModal" aria-hidden="true" role="dialog">
+        <div class="modal-backdrop" id="modalBackdrop"></div>
+        <div class="modal-dialog">
+            <button class="modal-close-btn" id="modalCloseBtn" aria-label="Close Project Modal">✕ CLOSE</button>
+            <div class="modal-content-area" id="modalContent">
+                <!-- Injected via JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
